@@ -108,17 +108,17 @@ jobs:
           STATUS="success"
 
           if [ "$DEPENDENCIES_OUTCOME" = "failure" ] || \
-             [ "$ANALYZE_OUTCOME" = "failure" ]; then
+              [ "$ANALYZE_OUTCOME" = "failure" ]; then
             STATUS="failed"
           fi
 
           if { [ "$BUILD_TARGET" = "apk" ] || [ "$BUILD_TARGET" = "all" ]; } && \
-             [ "$APK_OUTCOME" = "failure" ]; then
+              [ "$APK_OUTCOME" = "failure" ]; then
             STATUS="failed"
           fi
 
           if { [ "$BUILD_TARGET" = "appbundle" ] || [ "$BUILD_TARGET" = "all" ]; } && \
-             [ "$APPBUNDLE_OUTCOME" = "failure" ]; then
+              [ "$APPBUNDLE_OUTCOME" = "failure" ]; then
             STATUS="failed"
           fi
 
